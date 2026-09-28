@@ -9,4 +9,4 @@ Please give credit to any and all creators!
 
 * [Unbound Quest Menu + Complex Quests](https://github.com/lienne/pokeemerald-expansion/tree/unbound-quest-menu)
 
-Please feel free to @ me on Discord at @heymissbelle. I'm awful at seeing and replying to DMs so your best bet is to tag me directly on the RHH or Team Aqua's servers.
+Please feel free to @ me on Discord at @heymissbelle for any questions. I'm awful at seeing and replying to DMs so your best bet is to tag me directly on the RHH or Team Aqua's servers.
