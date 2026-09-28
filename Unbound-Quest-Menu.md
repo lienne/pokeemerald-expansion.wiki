@@ -13,8 +13,10 @@ This feature branch is based off of the work of psf and ruby. I originally imple
 
 With a clean working directory, run the following commands:
 
-`git remote add belle https://github.com/lienne/pokeemerald-expansion.git`
-`git pull belle unbound-quest-menu`
+```
+git remote add belle https://github.com/lienne/pokeemerald-expansion.git
+git pull belle unbound-quest-menu
+```
 
 Fix any merge conflicts and commit the merge.
 For any questions about merge conflicts, please ask in the RHH or Team Aqua servers in their respective romhacking-help channels.
